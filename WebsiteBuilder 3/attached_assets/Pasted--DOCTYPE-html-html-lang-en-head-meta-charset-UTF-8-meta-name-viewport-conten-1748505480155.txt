@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Church Membership Form</title>
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+
+        .form-section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #ccc;
+        }
+
+        th,
+        td {
+            padding: 8px;
+            text-align: left;
+        }
+
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Church Membership Form</h1>
+
+    <form id="membershipForm">
+
+        <div class="form-section">
+            <h2>I. Información Personal (Personal Information)</h2>
+
+            <label for="fullName">Nombre completo (Full Name):</label>
+            <input type="text" id="fullName" name="fullName" required>
+
+            <label for="dob">Fecha de nacimiento (Date of Birth):</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="email">Correo (Email):</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="address">Domicilio (Address):</label>
+            <textarea id="address" name="address" rows="4" required></textarea>
+
+            <label for="phone">Teléfono (Phone):</label>
+            <input type="tel" id="phone" name="phone">
+
+            <label for="mobile">Celular (Mobile):</label>
+            <input type="tel" id="mobile" name="mobile">
+
+            <label>Estado civil (Marital Status):</label>
+            <div class="radio-group">
+                <input type="radio" id="maritalStatusSingle" name="maritalStatus" value="Soltero" required>
+                <label for="maritalStatusSingle">Soltero (Single)</label>
+
+                <input type="radio" id="maritalStatusMarried" name="maritalStatus" value="Casado">
+                <label for="maritalStatusMarried">Casado (Married)</label>
+
+                <input type="radio" id="maritalStatusDivorced" name="maritalStatus" value="Divorciado">
+                <label for="maritalStatusDivorced">Divorciado (Divorced)</label>
+
+                <input type="radio" id="maritalStatusSeparated" name="maritalStatus" value="Separado">
+                <label for="maritalStatusSeparated">Separado (Separated)</label>
+
+                <input type="radio" id="maritalStatusWidowed" name="maritalStatus" value="Viudo">
+                <label for="maritalStatusWidowed">Viudo (Widowed)</label>
+            </div>
+
+            <label for="spouseName">Nombre de esposo (a) (Spouse's Name):</label>
+            <input type="text" id="spouseName" name="spouseName">
+
+            <label for="anniversary">Aniversario (Anniversary):</label>
+            <input type="date" id="anniversary" name="anniversary">
+
+            <label>Nombre y fecha de nacimiento de sus hijos (Children's Names and Dates of Birth):</label>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre (Name)</th>
+                        <th>Fecha de Nacimiento (Date of Birth)</th>
+                        <th>Nombre (Name)</th>
+                        <th>Fecha de Nacimiento (Date of Birth)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><input type="text" name="childName1"></td>
+                        <td><input type="date" name="childDOB1"></td>
+                        <td><input type="text" name="childName5"></td>
+                        <td><input type="date" name="childDOB5"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" name="childName2"></td>
+                        <td><input type="date" name="childDOB2"></td>
+                        <td><input type="text" name="childName6"></td>
+                        <td><input type="date" name="childDOB6"></td>
+                    </tr>
+                     <tr>
+                        <td><input type="text" name="childName3"></td>
+                        <td><input type="date" name="childDOB3"></td>
+                        <td><input type="text" name="childName7"></td>
+                        <td><input type="date" name="childDOB7"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" name="childName4"></td>
+                        <td><input type="date" name="childDOB4"></td>
+                         <td><input type="text" name="childName8"></td>
+                        <td><input type="date" name="childDOB8"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <label for="nationality">Nacionalidad (Nationality):</label>
+            <input type="text" id="nationality" name="nationality">
+
+            <label for="baptismDate">Fecha y lugar donde fue bautizado (Date and Place of Baptism):</label>
+            <input type="date" id="baptismDate" name="baptismDate">
+            <input type="text" id="baptismPlace" name="baptismPlace" placeholder="Lugar (Place)">
+
+            <label for="attendanceLength">Hace cuanto tiempo que asiste a la IBB (How long have you been attending IBB):</label>
+            <input type="text" id="attendanceLength" name="attendanceLength">
+        </div>
+
+        <div class="form-section">
+            <h2>II. Declaración Doctrinal (Doctrinal Statement)</h2>
+
+            <label>¿Está dispuesto a someterse a los estatutos establecidos por IBB? (Are you willing to submit to the statutes established by IBB?):</label>
+            <div class="radio-group">
+                <input type="radio" id="agreeToStatutesYes" name="agreeToStatutes" value="Sí" required>
+                <label for="agreeToStatutesYes">Sí (Yes)</label>
+
+                <input type="radio" id="agreeToStatutesNo" name="agreeToStatutes" value="No">
+                <label for="agreeToStatutesNo">No</label>
+            </div>
+
+            <label>¿Ha leído la declaración doctrinal de la IBB? (Have you read the doctrinal statement of IBB?):</label>
+            <div class="radio-group">
+                <input type="radio" id="readStatementYes" name="readStatement" value="Sí" required>
+                <label for="readStatementYes">Sí (Yes)</label>
+
+                <input type="radio" id="readStatementNo" name="readStatement" value="No">
+                <label for="readStatementNo">No</label>
+            </div>
+
+            <label>¿Está de acuerdo con lo contenido en la declaración doctrina de la IBB? (Do you agree with the content of the doctrinal statement of IBB?):</label>
+            <div class="radio-group">
+                <input type="radio" id="agreeWithStatementYes" name="agreeWithStatement" value="Sí" required>
+                <label for="agreeWithStatementYes">Sí (Yes)</label>
+
+                <input type="radio" id="agreeWithStatementNo" name="agreeWithStatement" value="No">
+                <label for="agreeWithStatementNo">No</label>
+            </div>
+
+            <label>¿Tiene desacuerdos teológicos con la declaración doctrina de la IBB? (Do you have theological disagreements with the doctrinal statement of IBB?):</label>
+            <div class="radio-group">
+                <input type="radio" id="hasDisagreementsYes" name="hasDisagreements" value="Sí" required>
+                <label for="hasDisagreementsYes">Sí (Yes)</label>
+
+                <input type="radio" id="hasDisagreementsNo" name="hasDisagreements" value="No">
+                <label for="hasDisagreementsNo">No</label>
+            </div>
+
+            <label for="disagreements">Si respondió sí, indique cuales son: (If you answered yes, please indicate what they are):</label>
+            <textarea id="disagreements" name="disagreements" rows="4"></textarea>
+        </div>
+
+        <div class="form-section">
+            <h2>III. Pacto de Membresía (Membership Covenant)</h2>
+            <p>
+                Al hacerme miembro de la IBB me comprometo a apoyar la declaración de fe, los principios
+                doctrinales, la misión y visión de la iglesia, el gobierno y liderazgo de la iglesia, así como la
+                teología del ministerio, sus planes y estrategias, para la gloria de Dios.
+                Después de haber cumplido con los requerimientos establecidos por IBB a tales fines, libre,
+                voluntariamente y de buena fe, firmo este pacto por el cual me comprometo a:
+
+                1.  Velar por la unidad de la iglesia. Esto implica aceptar, amar y perdonar al hermano
+                cuando sea necesario, de la misma forma que Cristo me ha aceptado, amado y perdonado.
+                (Juan15:12; Romanos 15:7; Colosenses 3:12-13).
+
+                2.  Cumplir con mi responsabilidad como creyente. Esto incluye (pero no se limita a):
+                asistir regularmente a las actividades de la iglesia (Hebreos 10:25), orar por mi iglesia,
+                invitar a otros a conocer y recibir las bendiciones de Dios y vivir de tal forma que mi vida
+                honre el nombre de Cristo y el de esta iglesia; vivir en integridad y santidad en todas las
+                áreas de mi vida (Filipenses 1:4-5; Efesios 4:1).
+
+                3.  Servir a Dios en mi iglesia. Por tanto, es mi responsabilidad poner mis dones y talentos
+                al servicio de este cuerpo de Cristo, de forma prioritaria para el fortalecimiento de esta
+                congregación (1 Pedro 4:10).
+
+                4.  Apoyar financieramente a esta iglesia. En este sentido, entiendo que es responsabilidad
+                de los miembros de la iglesia el aportar económicamente de manera regular para que los
+                compromisos que la iglesia enfrenta puedan ser honrados (pagados) oportunamente. En
+                otras palabras, entiendo que la "obra del ministerio" necesita de mis recursos económicos
+                para poder llevarse a cabo. Entiendo por "obra del ministerio": el sostenimiento de los
+                siervos y obreros que laboran para la iglesia (1 Timoteo 5:18), las iniciativas de ayuda al
+                necesitado (1 Corintios 16:1), las iniciativas para proclamar el mensaje del evangelio en
+                nuestro país y en las naciones (Mateo 28:19), así como la construcción y mantenimiento
+                de instalaciones físicas que hagan posible que la iglesia pueda hacer discípulos
+                apropiadamente (Mateo 28:19).
+
+                5.  Apoyar a mis líderes como lo instruye la Palabra de Dios (Hebreos 13:17).
+
+                6.  Reconozco y acepto que:
+
+                a.  En caso de incurrir en pecado que requiera confesión, amonestación o disciplina
+                pública, es responsabilidad de los líderes de la IBB llevar a cabo el proceso
+                bíblico, según Mateo 18:15-20, por lo que acepto libremente someterme a dicho
+                proceso.
+
+                b.  En caso de falta de arrepentimiento de mi parte, a juicio de las autoridades
+                pastorales de la IBB, puedo ser expulsado de la iglesia, en conformidad con lo
+                estipulado en la Palabra en el texto antes citado. En ese caso quedaría sin efecto
+                mi condición de miembro (2 Tesalonicenses 3:14-15, 1 Corintios 5:2, Tito 3:10,
+                Gálatas 6:1).
+
+                c.  Estas medidas, son necesarias y beneficiosas tanto para cada miembro individual
+                como para la congregación en general.
+
+                d.  El objetivo de estas medidas disciplinarias prescritas por la Palabra de Dios está
+                dirigidas a fortalecer mi comunión con el Señor y con la iglesia; y como tal, esto
+                resultaría en una bendición para mi vida, dando con ello gloria a Dios.
+
+                e.  En caso de incurrir en una falta que amerite confrontación, amonestación,
+                disciplina, expulsión o cualquier otro tipo de sanción de parte de las autoridades
+                pastorales de la IBB, más que ejerciendo una facultad, dichas autoridades
+                pastorales estarían cumpliendo un mandato bíblico, por lo que al momento de
+                ejercer cualquier proceso de confrontación, amonestación, disciplina o expulsión
+                no lo estarían haciendo a título personal, sino en sujeción a la Palabra de Dios.
+
+                f.  Dios ha dejado instrucciones para que su iglesia se maneje bajo su señorío.
+                Por tanto, en caso de incurrir en pecado que implique confrontación, amonestación,
+                disciplina, expulsión o cualquier otro tipo de sanción, conforme al proceso bíblico
+                de los textos antes citados, reconozco a las autoridades pastorales de la IBB y no a
+                una jurisdicción secular, como las únicas competentes para cumplir dicho
+                procedimiento e imponer la sanción que corresponda. Dios nos dejó directrices
+                especificas en su Palabra y como cristiano así las reconozco y las acepto, como
+                estipuladas en 1 Corintios 6:1-7.
+
+                g.  En caso de recurrir en algún momento a consejería con alguna de las autoridades
+                pastorales o líderes de la IBB, dicho proceso se seguirá de conformidad con el
+                patrón bíblico, y reconozco la facultad de dichas autoridades o líderes de
+                referirme a cualquier médico para el caso de que las razones que motiven la
+                consejería tengan su origen en problemas físicos del cuerpo. Las autoridades
+                pastorales de la IBB estarían en ese caso autorizadas para comunicarme tal
+                decisión.
+
+                Como consecuencia de todo lo anterior, dejo en manos de Dios y de mis líderes el manejo de los
+                asuntos de la esta iglesia, incluyendo los asuntos de disciplina y consejería pastoral ya
+                mencionados anteriormente.
+
+                Mi firma a este pacto deja sin efecto cualquier otro que haya sido suscrito por mí con anterioridad.
+                Reconozco que las autoridades pastorales de IBB tienen plena facultad para introducir los cambios
+                necesarios a los pactos de membresía de la iglesia, este y cualquier otro. Esto con la finalidad de
+                adecuarlos cuando las circunstancias imperantes lo ameriten, para preservar no sólo a la iglesia
+                como institución eclesiástica, sino también los valores morales y los principios teológicos
+                contenidos en las Sagradas Escrituras. Entiendo que estas medidas no solo protegen a la iglesia
+                como institución, sino también las ovejas o miembros puestos bajo el cuidado pastoral, por el
+                Señor Jesucristo.
+            </p>
+
+            <label for="signature">Firma del solicitante (Applicant's Signature):</label>
+            <input type="text" id="signature" name="signature" required>
+
+            <label for="signatureDate">Fecha (Date):</label>
+            <input type="date" id="signatureDate" name="signatureDate" required>
+        </div>
+
+        <div class="form-section">
+            <h2>IV. Testimonio de Salvación (Testimony of Salvation)</h2>
+
+            <label for="testimonyName">Nombre (Name):</label>
+            <input type="text" id="testimonyName" name="testimonyName" required>
+
+            <label for="lifeBeforeSalvation">¿Cómo era su vida antes de su salvación? (What was your life like before your salvation?):</label>
+            <textarea id="lifeBeforeSalvation" name="lifeBeforeSalvation" rows="4" required></textarea>
+
+            <label for="howHeardGospel">¿Cómo conoció el evangelio? (How did you come to know the gospel?):</label>
+            <textarea id="howHeardGospel" name="howHeardGospel" rows="4" required></textarea>
+
+            <label for="lifeAfterSalvation">¿Cómo ha cambiado su vida después de su salvación? (How has your life changed since your salvation?):</label>
+            <textarea id="lifeAfterSalvation" name="
